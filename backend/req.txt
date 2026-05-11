@@ -1,0 +1,14 @@
+python-dotenv
+pandas
+requests
+pymongo
+gitpython
+scikit-learn
+fastapi
+uvicorn
+openai
+websockets
+httpx
+pymupdf
+pymupdf4llm
+neo4j
